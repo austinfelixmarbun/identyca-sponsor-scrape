@@ -26,6 +26,7 @@ class SponsorRecord(BaseModel):
   website: Optional[str] = None
   logo_source_url: Optional[str] = None
   logo_file: Optional[str] = None
+  source_page_url: str
   name_method: NameMethod
   confidence_score: float = Field(..., ge=0.0, le=1.0)
   need_review: bool = False

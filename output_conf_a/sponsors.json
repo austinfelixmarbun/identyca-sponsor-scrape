@@ -1,0 +1,515 @@
+{
+  "event": {
+    "name": "10th Annual Outsourcing in Clinical Trials Korea 2025 - Arena International",
+    "url": "https://www.arena-international.com/event/octkorea2025/#sponsors",
+    "start_date": null,
+    "end_date": null,
+    "city": null,
+    "country": null,
+    "scraped_at": "2026-12-03T16:09:56.092847+00:00"
+  },
+  "sponsors": [
+    {
+      "name": "Jupiter Research Services",
+      "tier_raw": "Featured Sponsor",
+      "tier_normalised": "other",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2025/02/Jupiter-Research-Services-Logo-scaled.jpg",
+      "logo_file": "logos/jupiter-research-services.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 47,
+      "score_reasons": [
+        "Tier 'other' contributes 12/45 pts",
+        "Top-1 page placement adds 20/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Novotech Navy New Tag",
+      "tier_raw": "Featured Sponsor",
+      "tier_normalised": "other",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2024/03/Novotech-TM-logo-navy-new-tag.jpg",
+      "logo_file": "logos/novotech-navy-new-tag.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 46,
+      "score_reasons": [
+        "Tier 'other' contributes 12/45 pts",
+        "Top-2 page placement adds 19/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Accmed",
+      "tier_raw": "Session Sponsor",
+      "tier_normalised": "other",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2025/09/ACCMED-logo-scaled.jpg",
+      "logo_file": "logos/accmed.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 46,
+      "score_reasons": [
+        "Tier 'other' contributes 12/45 pts",
+        "Top-3 page placement adds 19/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Akesa",
+      "tier_raw": "Session Sponsor",
+      "tier_normalised": "other",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2025/01/akesa.png",
+      "logo_file": "logos/akesa.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 45,
+      "score_reasons": [
+        "Tier 'other' contributes 12/45 pts",
+        "Top-4 page placement adds 18/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Avance Clinical High Res",
+      "tier_raw": "Session Sponsor",
+      "tier_normalised": "other",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2026/02/Avance-Clinical-High-Res-Logo.jpg",
+      "logo_file": "logos/avance-clinical-high-res.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 45,
+      "score_reasons": [
+        "Tier 'other' contributes 12/45 pts",
+        "Top-5 page placement adds 18/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "G42 Iros Full Version M42 Logo B Email",
+      "tier_raw": "Session Sponsor",
+      "tier_normalised": "other",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2024/08/G42-IROS-full-version-M42-Logo_B-2024_EMAIL.png",
+      "logo_file": "logos/g42-iros-full-version-m42-logo-b-email.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 44,
+      "score_reasons": [
+        "Tier 'other' contributes 12/45 pts",
+        "Top-6 page placement adds 17/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Nucleus Network Logo Rgb",
+      "tier_raw": "Session Sponsor",
+      "tier_normalised": "other",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2026/05/Nucleus-Network-Master-Logo_RGB.webp",
+      "logo_file": "logos/nucleus-network-logo-rgb.webp",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 43,
+      "score_reasons": [
+        "Tier 'other' contributes 12/45 pts",
+        "Top-7 page placement adds 16/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Biolabs Tagline",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2022/09/360biolabs-logo-CMYK-tagline.png",
+      "logo_file": "logos/biolabs-tagline.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 46,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-8 page placement adds 16/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Almaclog",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2022/09/almaclog5.jpg",
+      "logo_file": "logos/almaclog.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 45,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-9 page placement adds 15/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Catalent Pharma Services Color",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2025/11/Catalent-Pharma-Services-TM-Logo-Color-RGB.png",
+      "logo_file": "logos/catalent-pharma-services-color.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 45,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-10 page placement adds 15/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Chillipharm Red",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2026/10/CHILLIPHARM-LOGO-update-RED.png",
+      "logo_file": "logos/chillipharm-red.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 44,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-11 page placement adds 14/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Clarenta Composition Description Blue",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2026/09/Clarenta-Primary-Logo-Composition_Description_Blue-1-scaled.jpg",
+      "logo_file": "logos/clarenta-composition-description-blue.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 43,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-12 page placement adds 13/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Clinigenlogodarkgreencmyk",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2025/06/ClinigenLogoDarkGreenCMYK.jpg",
+      "logo_file": "logos/clinigenlogodarkgreencmyk.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 43,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-13 page placement adds 13/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Cmicgroup",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2023/09/CMICgroup-logo-PVC.png",
+      "logo_file": "logos/cmicgroup.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 42,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-14 page placement adds 12/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Dineras Main Logo Negative",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2022/12/DINERAS_main_logo_negative.jpg",
+      "logo_file": "logos/dineras-main-logo-negative.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 42,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-15 page placement adds 12/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "New Distill",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2024/05/New-DISTILL.png",
+      "logo_file": "logos/new-distill.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 41,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-16 page placement adds 11/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Emsere Logo Cmyk",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2024/02/Emsere_Logo_CMYK-_4_-EPS.png",
+      "logo_file": "logos/emsere-logo-cmyk.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 40,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-17 page placement adds 10/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Eurofins",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2024/04/eurofins-0.png",
+      "logo_file": "logos/eurofins.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 40,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-18 page placement adds 10/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Euph Cts",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2024/02/1-logo-EUPH-cts2.png",
+      "logo_file": "logos/euph-cts.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 39,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-19 page placement adds 9/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Medpacelogo",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2022/09/Medpacelogo-scaled.jpg",
+      "logo_file": "logos/medpacelogo.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 39,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-20 page placement adds 9/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Spring Bio Solution C2C",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2025/11/Spring-Bio-Solution-Logo-Final-c2c-07-scaled.png",
+      "logo_file": "logos/spring-bio-solution-c2c.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 38,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-21 page placement adds 8/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Thermo Fisher Scientific Red Bg",
+      "tier_raw": "Exhibitors",
+      "tier_normalised": "exhibitor",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2024/06/Thermo-Fisher-Scientific-Red-BG-1.jpg",
+      "logo_file": "logos/thermo-fisher-scientific-red-bg.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 37,
+      "score_reasons": [
+        "Tier 'exhibitor' contributes 15/45 pts",
+        "Top-22 page placement adds 7/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Emmes Group",
+      "tier_raw": "Co-Sponsor",
+      "tier_normalised": "other",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2025/02/Emmes-Group-Stacked-Logo-SM.jpg",
+      "logo_file": "logos/emmes-group.jpg",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 34,
+      "score_reasons": [
+        "Tier 'other' contributes 12/45 pts",
+        "Top-23 page placement adds 7/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "N Side",
+      "tier_raw": "Co-Sponsor",
+      "tier_normalised": "other",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2022/09/N-side.png",
+      "logo_file": "logos/n-side.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 33,
+      "score_reasons": [
+        "Tier 'other' contributes 12/45 pts",
+        "Top-24 page placement adds 6/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    },
+    {
+      "name": "Why With Us",
+      "tier_raw": "Take a look at our current sponsors",
+      "tier_normalised": "other",
+      "website": null,
+      "logo_source_url": "https://www.arena-international.com/wp-content/uploads/2023/02/20why-partner-with-us.png",
+      "logo_file": "logos/why-with-us.png",
+      "source_page_url": "https://www.arena-international.com/event/octkorea2025/",
+      "name_method": "filename",
+      "confidence_score": 0.6,
+      "need_review": false,
+      "sponsor_value_score": 33,
+      "score_reasons": [
+        "Tier 'other' contributes 12/45 pts",
+        "Top-25 page placement adds 6/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 10/20 pts"
+      ]
+    }
+  ],
+  "warnings": [
+    "Low confidence (0.6) for 'Jupiter Research Services' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Novotech Navy New Tag' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Accmed' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Akesa' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Avance Clinical High Res' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'G42 Iros Full Version M42 Logo B Email' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Nucleus Network Logo Rgb' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Biolabs Tagline' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Almaclog' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Catalent Pharma Services Color' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Chillipharm Red' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Clarenta Composition Description Blue' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Clinigenlogodarkgreencmyk' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Cmicgroup' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Dineras Main Logo Negative' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'New Distill' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Emsere Logo Cmyk' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Eurofins' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Euph Cts' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Medpacelogo' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Spring Bio Solution C2C' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Thermo Fisher Scientific Red Bg' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Emmes Group' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'N Side' via filename — flagged for human review.",
+    "Low confidence (0.6) for 'Why With Us' via filename — flagged for human review."
+  ]
+}

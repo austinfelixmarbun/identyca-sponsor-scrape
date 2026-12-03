@@ -1,0 +1,850 @@
+{
+  "event": {
+    "name": "SSIEM 2026 Helsinki",
+    "url": "https://www.ssiem2026.org",
+    "start_date": null,
+    "end_date": null,
+    "city": null,
+    "country": null,
+    "scraped_at": "2026-12-03T16:12:01.551489+00:00"
+  },
+  "sponsors": [
+    {
+      "name": "Chiesi",
+      "tier_raw": "Double Platinum Sponsor",
+      "tier_normalised": "platinum",
+      "website": "https://www.chiesi.com/en/home",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/14a20992d3504b44b826bc48e417bcf5",
+      "logo_file": "logos/chiesi.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 85,
+      "score_reasons": [
+        "Tier 'platinum' contributes 40/45 pts",
+        "Top-1 page placement adds 20/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Amicusrx",
+      "tier_raw": "Platinum Sponsors",
+      "tier_normalised": "platinum",
+      "website": "https://amicusrx.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/29ecbe1070484f05971ce8316a18527f",
+      "logo_file": "logos/amicusrx.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 85,
+      "score_reasons": [
+        "Tier 'platinum' contributes 40/45 pts",
+        "Top-2 page placement adds 20/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Biomarin",
+      "tier_raw": "Platinum Sponsors",
+      "tier_normalised": "platinum",
+      "website": "https://www.biomarin.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/b0fb8fffb67944429156d6e8f68e8dea",
+      "logo_file": "logos/biomarin.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 84,
+      "score_reasons": [
+        "Tier 'platinum' contributes 40/45 pts",
+        "Top-3 page placement adds 19/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Ptcbio",
+      "tier_raw": "Platinum Sponsors",
+      "tier_normalised": "platinum",
+      "website": "https://www.ptcbio.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/41fe2f97868e4304ad547f40589abf77",
+      "logo_file": "logos/ptcbio.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 84,
+      "score_reasons": [
+        "Tier 'platinum' contributes 40/45 pts",
+        "Top-4 page placement adds 19/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Takeda",
+      "tier_raw": "Platinum Sponsors",
+      "tier_normalised": "platinum",
+      "website": "https://www.takeda.com/science/areas-of-focus/rare-diseases/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/c2d80cdca29543469ff7d4da7ebf2f6f",
+      "logo_file": "logos/takeda.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 84,
+      "score_reasons": [
+        "Tier 'platinum' contributes 40/45 pts",
+        "Top-5 page placement adds 19/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Nestlehealthscience",
+      "tier_raw": "Platinum Sponsors",
+      "tier_normalised": "platinum",
+      "website": "https://www.nestlehealthscience.com/vitaflo",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/566b242d72c9445fa3d98a974bf01008",
+      "logo_file": "logos/nestlehealthscience.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 83,
+      "score_reasons": [
+        "Tier 'platinum' contributes 40/45 pts",
+        "Top-6 page placement adds 18/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Nutriciametabolics",
+      "tier_raw": "Gold Sponsors",
+      "tier_normalised": "gold",
+      "website": "https://www.nutriciametabolics.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/3220b6d2b135467e8fbb1ee9825270a5",
+      "logo_file": "logos/nutriciametabolics.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 76,
+      "score_reasons": [
+        "Tier 'gold' contributes 33/45 pts",
+        "Top-7 page placement adds 18/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Orchard-tx",
+      "tier_raw": "Gold Sponsors",
+      "tier_normalised": "gold",
+      "website": "https://www.orchard-tx.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/9c4b3d6bc62941a4b420e27e8411f681",
+      "logo_file": "logos/orchard-tx.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 76,
+      "score_reasons": [
+        "Tier 'gold' contributes 33/45 pts",
+        "Top-8 page placement adds 18/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Ultragenyx",
+      "tier_raw": "Gold Sponsors",
+      "tier_normalised": "gold",
+      "website": "https://www.ultragenyx.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/87f2fe00c3014658b1c54782cdd0d48e",
+      "logo_file": "logos/ultragenyx.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 75,
+      "score_reasons": [
+        "Tier 'gold' contributes 33/45 pts",
+        "Top-9 page placement adds 17/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Arcturusrx",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://arcturusrx.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/9ee66d312e92466795c6d62f8ee7e3b5",
+      "logo_file": "logos/arcturusrx.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 67,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-10 page placement adds 17/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Denalitherapeutics",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://www.denalitherapeutics.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/d9fd0cf178514d7bae1f01e11d479d24",
+      "logo_file": "logos/denalitherapeutics.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 67,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-11 page placement adds 17/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Dipharma",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://www.dipharma.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/c9e47ad321ef42e585deca838f67a831",
+      "logo_file": "logos/dipharma.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 66,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-12 page placement adds 16/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Immedica",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://www.immedica.com/en",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/c93b8fabaccb4f6e988c555c1077be80",
+      "logo_file": "logos/immedica.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 66,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-13 page placement adds 16/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Labsystemsdx",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://www.labsystemsdx.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/2fb703ada1124386b2e4663a2a527fbc",
+      "logo_file": "logos/labsystemsdx.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 66,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-14 page placement adds 16/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Lucanepharma",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://www.lucanepharma.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/8893f8f178bd46dca0f3430b27e3441b",
+      "logo_file": "logos/lucanepharma.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 65,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-15 page placement adds 15/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Metax",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://metax.org/en/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/818eebdc2761456c99f23c6a0da9dc39",
+      "logo_file": "logos/metax.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 65,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-16 page placement adds 15/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Otsuka-europe",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://www.otsuka-europe.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/ce0fe14a05a449949009e44155835953",
+      "logo_file": "logos/otsuka-europe.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 65,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-17 page placement adds 15/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Piamfarmaceutici",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://www.piamfarmaceutici.com/en/product-category/foods-for-special-medical-purposes-en/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/2d2da80844424d42b29575a416a3fb8e",
+      "logo_file": "logos/piamfarmaceutici.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 64,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-18 page placement adds 14/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Prekulab",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://www.prekulab.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/a257d9f1300a480882b4cf1e3e715ee2",
+      "logo_file": "logos/prekulab.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 64,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-19 page placement adds 14/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Sanofi",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://www.sanofi.com/en/our-science/therapeutic-areas/rare-diseases",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/160f6ffbb4c74c0cb322f63fc3afa214",
+      "logo_file": "logos/sanofi.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 64,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-20 page placement adds 14/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Travere",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://travere.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/0950cfed73254ac190fd5f40793e2224",
+      "logo_file": "logos/travere.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 63,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-21 page placement adds 13/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Zevra",
+      "tier_raw": "Silver Sponsors",
+      "tier_normalised": "silver",
+      "website": "https://zevra.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/6821fb1ad8a246b19b190f58028000e1",
+      "logo_file": "logos/zevra.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 63,
+      "score_reasons": [
+        "Tier 'silver' contributes 25/45 pts",
+        "Top-22 page placement adds 13/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "3billion",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://3billion.io/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/67462ba4fd31484a8a181e92bf6c03b7",
+      "logo_file": "logos/3billion.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 55,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-23 page placement adds 12/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Alexion",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://alexion.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/ac4972ed3ecc4e878ffd395bfd95773d",
+      "logo_file": "logos/alexion.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 55,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-24 page placement adds 12/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Archimedlife",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.archimedlife.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/c9e59accec2f46548db6ee5007adf26b",
+      "logo_file": "logos/archimedlife.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 55,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-25 page placement adds 12/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Azafaros",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.azafaros.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/8178964393d04da8b1b86bb17f33186f",
+      "logo_file": "logos/azafaros.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 54,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-26 page placement adds 11/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Cambrooke",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.cambrooke.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/b2e92a3e907c4eca941e4c2d250a22ca",
+      "logo_file": "logos/cambrooke.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 54,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-27 page placement adds 11/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Centogene",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.centogene.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/be1d56e54766409a87e350502b9a87a8",
+      "logo_file": "logos/centogene.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 54,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-28 page placement adds 11/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Cyclotherapeutics",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://cyclotherapeutics.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/e109accacd724e09825923f7148071d5",
+      "logo_file": "logos/cyclotherapeutics.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 53,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-29 page placement adds 10/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Egetis",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.egetis.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/4dfc65d599ee4a9488c6a42435be6bd6",
+      "logo_file": "logos/egetis.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 53,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-30 page placement adds 10/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Elmaresearch",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.elmaresearch.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/544e3db1f2664a3191a16b4b8572e83b",
+      "logo_file": "logos/elmaresearch.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 53,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-31 page placement adds 10/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Galen-pharma",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://galen-pharma.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/4daefd07119349fba4292bffac3344a5",
+      "logo_file": "logos/galen-pharma.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 52,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-32 page placement adds 9/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Gcbiopharma",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.gcbiopharma.com/eng/index.do",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/0daab8f5a7bb4b848cfd79714a714762",
+      "logo_file": "logos/gcbiopharma.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 52,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-33 page placement adds 9/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Gdnm",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.gdnm.nl",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/e9f1d414e5024f5a842f0229109d9ff4",
+      "logo_file": "logos/gdnm.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 52,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-34 page placement adds 9/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Gvicds",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.gvicds.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/5e2d4eb366b144f29ba03b5d7ee928ad",
+      "logo_file": "logos/gvicds.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 51,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-35 page placement adds 8/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Iecure",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://iecure.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/ab3f3435c19f41e29aa5b167deae0d41",
+      "logo_file": "logos/iecure.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 51,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-36 page placement adds 8/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Intrabio",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://intrabio.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/aad848e9d8a74a0487a97603824daf6d",
+      "logo_file": "logos/intrabio.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 51,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-37 page placement adds 8/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Jcrpharm",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://jcrpharm.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/47690148137847d7823a8e0f225fde54",
+      "logo_file": "logos/jcrpharm.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 50,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-38 page placement adds 7/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Lacar-mdx",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.lacar-mdx.com/en/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/622dbeb257c54d818298ad6556c1060d",
+      "logo_file": "logos/lacar-mdx.jpg",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 50,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-39 page placement adds 7/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Mirumpharma",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://mirumpharma.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/61495dfbfc974f9f97d9ef35d62a443d",
+      "logo_file": "logos/mirumpharma.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 50,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-40 page placement adds 7/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Modernatx",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.modernatx.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/24680c34c97e45a29d389c21a8d8b2b9",
+      "logo_file": "logos/modernatx.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 49,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-41 page placement adds 6/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Sentynl",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://sentynl.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/10898ebe299148fe80557a1a94057382",
+      "logo_file": "logos/sentynl.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 49,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-42 page placement adds 6/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Taranis-nutrition",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.taranis-nutrition.com/en/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/60f882f9d9fa4c24996300d86f749b5a",
+      "logo_file": "logos/taranis-nutrition.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 49,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-43 page placement adds 6/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    },
+    {
+      "name": "Uniqure",
+      "tier_raw": "Bronze Sponsors",
+      "tier_normalised": "bronze",
+      "website": "https://www.uniqure.com/",
+      "logo_source_url": "https://airdrive.eventsair.com/eventsairwesteuprod/production-confedent-public/0c039b0773504d50a694b27ac4c5fba6",
+      "logo_file": "logos/uniqure.png",
+      "source_page_url": "https://www.ssiem2026.org/sponsors",
+      "name_method": "link_domain",
+      "confidence_score": 0.88,
+      "need_review": false,
+      "sponsor_value_score": 48,
+      "score_reasons": [
+        "Tier 'bronze' contributes 18/45 pts",
+        "Top-44 page placement adds 5/20 pts",
+        "Single-listing presence (+5/15 pts)",
+        "Record completeness (website + logo) adds 20/20 pts"
+      ]
+    }
+  ],
+  "warnings": []
+}
