@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Identyca Sponsor Scraper & Scorer
 
 A command-line tool that finds sponsor pages on a conference website, collects sponsor details, downloads their logos, and scores each sponsor.
